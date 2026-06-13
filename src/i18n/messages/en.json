@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Home",
+    "gifts": "Gifts",
+    "pins": "Pins",
+    "palestine": "Palestine Products",
+    "reviews": "Reviews",
+    "cart": "Cart",
+    "login": "Login"
+  },
+  "home": {
+    "heroKicker": "Custom design & printing",
+    "heroTitle": "Together, we reach the summit",
+    "heroSubtitle": "Custom gifts, pins and creations, crafted with passion in Tunisia.",
+    "heroCta": "Explore the shop",
+    "galleryTitle": "Our product gallery",
+    "gallerySubtitle": "Dive deep into our designs.",
+    "reviewsCta": "See customer reviews"
+  },
+  "gifts": {
+    "heroKicker": "Made with love",
+    "heroTitle": "Looking for a gift?",
+    "heroSubtitle": "Custom mugs, bottles, notebooks and gift sets — each piece unique, designed for you.",
+    "heroCta": "Order on Facebook",
+    "galleryTitle": "Our personalized gifts",
+    "gallerySubtitle": "Choose your item and personalize it to your taste."
+  },
+  "pins": {
+    "heroKicker": "Expression & identity",
+    "heroTitle": "Stand out with unique pins",
+    "heroSubtitle": "School logo, special photo or inspiring quote — the nicest keepsake.",
+    "heroCta": "Order on Facebook",
+    "galleryTitle": "Our custom pins",
+    "gallerySubtitle": "Clip your identity wherever you go."
+  },
+  "palestine": {
+    "heroKicker": "Solidarity & support",
+    "heroTitle": "Wherever we are, Palestine is with us",
+    "heroSubtitle": "Creations that express your support and love for Palestine.",
+    "heroCta": "Order on Facebook",
+    "galleryTitle": "Palestine Products",
+    "gallerySubtitle": "Every purchase is an act of solidarity."
+  },
+  "reviews": {
+    "pageTitle": "Customer Reviews",
+    "title": "What our customers say",
+    "subtitle": "Average rating: {avg}/5 — {count} reviews"
+  },
+  "login": {
+    "title": "Login",
+    "subtitle": "Access your Fenix space.",
+    "emailLabel": "Email address",
+    "passwordLabel": "Password",
+    "submitLabel": "Sign in",
+    "socialLabel": "Follow us"
+  },
+  "cta": {
+    "title": "We Stand With Palestine",
+    "subtitle": "Every Fenix creation carries hope and resistance. Order and support.",
+    "button": "Order on Facebook"
+  },
+  "common": {
+    "lookMore": "Learn more",
+    "orderNow": "Order now",
+    "brand": "Fenix Tunisia",
+    "tagline": "We Stand With Palestine",
+    "languageLabel": "Language",
+    "email": "Email"
+  },
+  "footer": {
+    "contact": "Contact Us",
+    "about": "About Us",
+    "aboutText": "Design & printing: notebooks, pins, mugs, gifts, keychains (personalized).",
+    "rights": "All rights reserved."
+  }
+}

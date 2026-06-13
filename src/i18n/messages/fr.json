@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "gifts": "Cadeaux",
+    "pins": "Pins",
+    "palestine": "Produits Palestine",
+    "reviews": "Avis clients",
+    "cart": "Panier",
+    "login": "Connexion"
+  },
+  "home": {
+    "heroKicker": "Design & impression personnalisés",
+    "heroTitle": "Ensemble, nous atteignons le sommet",
+    "heroSubtitle": "Cadeaux, pins et créations sur mesure, imaginés avec passion en Tunisie.",
+    "heroCta": "Découvrir la boutique",
+    "galleryTitle": "Notre galerie de produits",
+    "gallerySubtitle": "Plongez dans la profondeur de nos créations.",
+    "reviewsCta": "Voir les avis clients"
+  },
+  "gifts": {
+    "heroKicker": "Personnalisé avec amour",
+    "heroTitle": "Tu cherches un cadeau ?",
+    "heroSubtitle": "Mugs, gourdes, carnets et coffrets sur mesure — chaque pièce unique, conçue pour toi.",
+    "heroCta": "Commander sur Facebook",
+    "galleryTitle": "Nos cadeaux personnalisés",
+    "gallerySubtitle": "Choisissez votre article et personnalisez-le à votre goût."
+  },
+  "pins": {
+    "heroKicker": "Expression & identité",
+    "heroTitle": "Démarque-toi avec des pins uniques",
+    "heroSubtitle": "Logo d’école, photo marquante ou citation inspirante — le plus beau des souvenirs.",
+    "heroCta": "Commander sur Facebook",
+    "galleryTitle": "Nos pins personnalisés",
+    "gallerySubtitle": "Accrochez votre identité partout où vous allez."
+  },
+  "palestine": {
+    "heroKicker": "Solidarité & soutien",
+    "heroTitle": "Où que nous soyons, la Palestine est avec nous",
+    "heroSubtitle": "Des créations qui expriment votre soutien et votre amour pour la Palestine.",
+    "heroCta": "Commander sur Facebook",
+    "galleryTitle": "Produits Palestine",
+    "gallerySubtitle": "Chaque achat est un acte de solidarité."
+  },
+  "reviews": {
+    "pageTitle": "Avis clients",
+    "title": "Ce que disent nos clients",
+    "subtitle": "Note moyenne : {avg}/5 — {count} avis"
+  },
+  "login": {
+    "title": "Connexion",
+    "subtitle": "Accédez à votre espace Fenix.",
+    "emailLabel": "Adresse email",
+    "passwordLabel": "Mot de passe",
+    "submitLabel": "Se connecter",
+    "socialLabel": "Suivez-nous"
+  },
+  "cta": {
+    "title": "We Stand With Palestine",
+    "subtitle": "Chaque création Fenix porte l’espoir et la résistance. Commandez et soutenez.",
+    "button": "Commander sur Facebook"
+  },
+  "common": {
+    "lookMore": "En savoir plus",
+    "orderNow": "Commander",
+    "brand": "Fenix Tunisie",
+    "tagline": "We Stand With Palestine",
+    "languageLabel": "Langue",
+    "email": "Email"
+  },
+  "footer": {
+    "contact": "Contactez-nous",
+    "about": "À propos",
+    "aboutText": "Design & impression : carnets, pins, mugs, cadeaux, porte-clés (personnalisés).",
+    "rights": "Tous droits réservés."
+  }
+}

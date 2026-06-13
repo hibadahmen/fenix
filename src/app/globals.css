@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+/* ===================================================================
+   FENIX — DESIGN TOKENS (Source unique de vérité)
+   Toute couleur / typo / espacement / ombre du site dérive d'ici.
+   Cf. cahierCharge.md §4.1
+   =================================================================== */
+:root {
+  /* Couleurs de marque */
+  --fenix-red: #890509;
+  --fenix-red-dark: #680307;
+  --fenix-green: #016515;
+  --fenix-gold: #ffcc00;
+  --fenix-ink: #161616;
+  --fenix-paper: #ffffff;
+  --fenix-muted: #f5f1ed;
+
+  /* Sémantique */
+  --color-primary: var(--fenix-red);
+  --color-primary-dark: var(--fenix-red-dark);
+  --color-accent: var(--fenix-gold);
+  --color-success: var(--fenix-green);
+  --background: var(--fenix-paper);
+  --foreground: var(--fenix-ink);
+  --surface: var(--fenix-muted);
+
+  /* Rayons */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Ombres */
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 12px 30px rgba(0, 0, 0, 0.16);
+  --shadow-lg: 0 24px 70px rgba(0, 0, 0, 0.28);
+
+  /* Transition */
+  --ease: 0.25s ease;
+}
+
+/* Mapping des tokens vers le thème Tailwind v4 (utilisables en classes) */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+
+  --color-fenix-red: var(--fenix-red);
+  --color-fenix-red-dark: var(--fenix-red-dark);
+  --color-fenix-green: var(--fenix-green);
+  --color-fenix-gold: var(--fenix-gold);
+  --color-fenix-ink: var(--fenix-ink);
+  --color-fenix-paper: var(--fenix-paper);
+
+  --color-primary: var(--color-primary);
+  --color-primary-dark: var(--color-primary-dark);
+  --color-accent: var(--color-accent);
+  --color-success: var(--color-success);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-pill: var(--radius-pill);
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+  --font-arabic: var(--font-arabic);
+}
+
+/* ===================================================================
+   BASE
+   =================================================================== */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+/* Direction RTL (arabe) : la police arabe prend le relais */
+html[dir="rtl"] body {
+  font-family: var(--font-arabic), var(--font-body), system-ui, sans-serif;
+}
+
+/* Accessibilité : focus visible cohérent */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}

@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "gifts": "هدايا",
+    "pins": "بينز",
+    "palestine": "منتجات فلسطين",
+    "reviews": "آراء العملاء",
+    "cart": "سلة",
+    "login": "تسجيل الدخول"
+  },
+  "home": {
+    "heroKicker": "تصميم وطباعة مخصصين",
+    "heroTitle": "معاً، نبلغ القِمّة",
+    "heroSubtitle": "هدايا وبينز وإبداعات حسب الطلب مصنوعة بشغف في تونس.",
+    "heroCta": "اكتشف المتجر",
+    "galleryTitle": "معرضنا الإبداعي",
+    "gallerySubtitle": "غص في عالم تصاميمنا.",
+    "reviewsCta": "رؤية آراء العملاء"
+  },
+  "gifts": {
+    "heroKicker": "مصنوع بحب",
+    "heroTitle": "تبحث عن هدية؟",
+    "heroSubtitle": "أكواب، قناني، دفاتر وصناديق هدايا — كل قطعة فريدة، مصمّمة لك.",
+    "heroCta": "اطلب عبر فيسبوك",
+    "galleryTitle": "هدايانا المخصصة",
+    "gallerySubtitle": "اختر منتجك وخصصه حسب ذوقك."
+  },
+  "pins": {
+    "heroKicker": "تعبير وهوية",
+    "heroTitle": "ميز نفسك ببينز فريدة",
+    "heroSubtitle": "شعار مدرسة صورة مميزة أو جملة تحفيزية  أجمل هدية تبقى ذكرى.",
+    "heroCta": "اطلب عبر فيسبوك",
+    "galleryTitle": "بينزاتنا المخصصة",
+    "gallerySubtitle": "علق هويتك أينما ذهبت."
+  },
+  "palestine": {
+    "heroKicker": "تضامن ودعم",
+    "heroTitle": "أينما كنا، فلسطين معنا",
+    "heroSubtitle": "إبداعات تعبّر عن دعمك وحبك لفلسطين.",
+    "heroCta": "اطلب عبر فيسبوك",
+    "galleryTitle": "منتجات فلسطين",
+    "gallerySubtitle": "كل عملية شراء هي فعل تضامن."
+  },
+  "reviews": {
+    "pageTitle": "آراء العملاء",
+    "title": "ما يقوله عملاؤنا",
+    "subtitle": "متوسط التقييم: {avg}/5 — {count} تقييم"
+  },
+  "login": {
+    "title": "تسجيل الدخول",
+    "subtitle": "ادخل إلى فضاء فينيكس الخاص بك.",
+    "emailLabel": "عنوان البريد الإلكتروني",
+    "passwordLabel": "كلمة المرور",
+    "submitLabel": "تسجيل الدخول",
+    "socialLabel": "تابعنا"
+  },
+  "cta": {
+    "title": "We Stand With Palestine",
+    "subtitle": "كل إبداع فينيكس يحمل الأمل والصمود. اطلب وادعم.",
+    "button": "اطلب عبر فيسبوك"
+  },
+  "common": {
+    "lookMore": "اعرف أكثر",
+    "orderNow": "اطلب الآن",
+    "brand": "فينيكس تونس",
+    "tagline": "We Stand With Palestine",
+    "languageLabel": "اللغة",
+    "email": "البريد"
+  },
+  "footer": {
+    "contact": "تواصل معنا",
+    "about": "من نحن",
+    "aboutText": "تصميم وطباعة: كراسات بينز أكواب هدايا ميداليات (مخصصة).",
+    "rights": "جميع الحقوق محفوظة."
+  }
+}

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avis client</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="icon" href="logoooooo.png" type="image/x-icon">
+
+  <style>
+    body {
+      overflow-y: auto;
+      overflow-x: hidden;
+      background-color: white;
+    }
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    header {
+        background: linear-gradient(90deg, rgba(131,58,180,1) 0%, rgba(253,29,184,1) 55%, rgba(252,176,69,1) 94%);
+    }
+
+    #entete {
+      color: #ffffff;
+      font-size: 50px;
+      font-family: "Times New Roman", Times, serif;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 50px;
+      animation: pulse 2s infinite;
+    }
+
+    #sous {
+      font-family:Arial, Helvetica, sans-serif;
+      color: #0b0303;
+      font-weight: bold;
+      font-size: 30px;
+      text-align: center;
+      margin-bottom: 70px;
+    }
+
+    @keyframes pulse {
+      0% {
+        transform: scale(1);
+        opacity: 1;
+      }
+      50% {
+        transform: scale(1.2);
+        opacity: 0.3;
+      }
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    #graph {
+      width: 100%;
+      max-width: 300px;
+  
+    }
+    #taille{
+      height: 100%;
+    }
+
+    header .row .col-md-7 {
+      padding: 76px 8px 58px;
+    }
+
+    #marr {
+      color: #8a602a;
+      font-size: 15px;
+    }
+    #rrrr{
+      color: #e40f12;
+      font-size: 15px;
+
+    }
+  
+
+    .btn {
+      background-color: #b3792e;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #a0672a;
+    }
+
+    .btnnn {
+      background-color: #cb2e45;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+    h5.card-title{
+      margin-bottom:25px ;
+    }
+    .btnnn:hover {
+      background-color: #a02436;
+    }
+    .btnbbb {
+      background-color: #b32eac;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      transition: 0.3s ease;
+    }
+
+    .btnbbb:hover {
+      background-color: #a31508;
+    }
+    .btnccc {
+      background-color: #2c225e;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+    .btnccc:hover {
+      background-color: #2b6203;
+    }
+   
+    .btnDD{
+      background-color: #dc0188;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+    .btnDD:hover {
+      background-color: #ac0a7e;
+    }
+  
+    a {
+      color: #ffffff;
+      text-decoration: none;
+    }
+    #roo{
+      color: #a02436;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .card-text {
+      font-size: 14px;
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    footer{
+      background: linear-gradient(90deg, rgba(131,58,180,1) 0%, rgba(253,29,184,1) 55%, rgba(252,176,69,1) 94%);
+
+      padding: 10px;
+    }
+    .a{
+        text-decoration: solid ;
+        color:rgb(82, 82, 42);
+        padding:5px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        transition: all 0.6s ease-out;
+    }
+    .a:hover{
+        background-color: #5d1194;
+        letter-spacing: 1px;
+        border-radius: 20px;
+        color: aliceblue;
+    }
+
+    .navbar {
+        background: linear-gradient(90deg, rgba(131,58,180,1) 0%, rgba(253,29,184,1) 55%, rgba(252,176,69,1) 94%);
+    }
+
+    .navbar .nav-link {
+        font-family: 'Roboto', sans-serif; 
+        color: #ffffff;
+        font-size: 20px;
+        letter-spacing: 0.5px; 
+        transition: all 0.3s ease-in-out; 
+    }
+
+  
+    .navbar .nav-link:hover {
+        color: #e90c5d; 
+        text-decoration: underline; 
+    }
+
+    .navbar .nav-link.active {
+        color: #fffb00; 
+        font-weight: bold;
+    }
+
+    .navbar .navbar-brand {
+        font-family: 'Playfair Display', serif;
+        font-size: 32px;
+        color: #ffffff; 
+        font-weight: 600;
+    }
+
+    .navbar .navbar-brand:hover {
+        color: #ffcc00; 
+    }
+
+    
+    .navbar-toggler {
+        border: none;
+    }
+    .logo-img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        margin-top: -15px;
+      margin-right: 20px;
+    }
+
+    
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg bg-light">
+      <div class="container-fluid">
+        <img src="logo.jpg" alt="Fénix Logo" class="logo-img">
+
+        <p class="navbar-brand" >Fénix tunisie</p>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="page1.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page3.html">pins</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="page2.html">gifts</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="page4.html">palestine product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link " href="LOgin1.html"> login</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="container text-center">
+      <div class="row">
+        <div class="col-md-7 col-sm-12" id="text">
+          <p>
+            <span id="entete">نحن في فينيكس نقدر آراء عملائنا الكرام<br></span>
+            <span id="sous">إذا كنت قد جربت خدماتنا أو منتجاتنا، فإننا نود سماع تجربت</span>
+          </p>
+        </div>
+        <div class="col-md-5 col-sm-12">
+          <img  src="customer-reviews.svg" id="graph" alt="Gift Illustration">
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+
+  <section>
+    <div class="container my-5">
+      <div class="card">
+        <div class="row g-0">
+          <div class="col-md-6">
+            <img src="460918302_122152433426272067_4750737140492242540_n copie.jpg" class="img-fluid rounded-start" alt="Personalized Mug 1">
+          </div>
+          <div class="col-md-6">
+            <img src="460918302_122152433426272067_4750737140492242540_n.jpg" class="img-fluid" alt="Personalized Mug 2">
+          </div>
+        </div>
+        <div class="card-body text-center">
+        <h5 class="card-title"> ✨ صور من الحرفاء✨
+          </h5>
+        </div>
+      </div>
+    
+
+      <div class="container my-5">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card">
+              <img src="417431440_705742871660501_8545491283521311537_n.jpg" class="card-img-top" alt="Card Image 1">
+            </div>
+          </div>
+    
+
+          <div class="col-md-6">
+            <div class="card">
+              <img src="417431440_705742871660501_8545491283521311537_n copie.jpg" class="card-img-top" alt="Card Image 2">
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="card my-5">
+        <div class="row g-0">
+          
+          <div class="col-md-4">
+            <img src="3.JPG" class="img-fluid" alt="Personalized Notebook 2">
+          </div>
+          <div class="col-md-4">
+            <img  src="3 copieGYH.jpg" class="img-fluid rounded-start" alt="Personalized Notebook 1">
+          </div>
+          <div class="col-md-4">
+            <img src="DSD.jpg" class="img-fluid rounded-end" alt="Personalized Notebook 3">
+          </div>
+        </div>
+        <div class="card-body text-center" >
+          <h5 class="card-title"> <br>🔻 
+              🔻 </h5>
+        </div>
+      </div>
+    
+
+
+    <div class="card my-5">
+      <div class="row g-0">
+        <div class="col-md-6">
+          <img src="1.JPG" class="img-fluid " alt=" octobar rose 1">
+        </div>
+        <div class="col-md-6">
+          <img src="2.JPG" class="img-fluid " id="taille" alt=" octobar rose 2">
+        </div>
+      </div>
+    </div>
+ 
+
+    
+    <div class="card my-5">
+      <div class="row g-0">
+        <div class="col-md-6">
+          <img src="5.JPG" class="img-fluid " alt=" octobar rose 1">
+        </div>
+        <div class="col-md-6">
+          <img src="6.JPG" class="img-fluid " id="taille" alt=" octobar rose 2">
+        </div>
+      </div>
+    </div>
+
+
+    
+    <div class="card my-5">
+      <div class="row g-0">
+        <div class="col-md-6">
+          <img src="7.JPG" class="img-fluid " alt=" octobar rose 1">
+        </div>
+        <div class="col-md-6">
+          <img src="8.JPG" class="img-fluid " id="taille" alt=" octobar rose 2">
+        </div>
+      </div>
+    </div>
+
+
+
+    <div class="card my-5">
+      <div class="row g-0">
+        <div class="col-md-6">
+          <img src="9.JPG" class="img-fluid " alt=" octobar rose 1">
+        </div>
+        <div class="col-md-6">
+          <img src="10.JPG" class="img-fluid " id="taille" alt=" octobar rose 2">
+        </div>
+      </div>
+    </div>
+
+
+
+
+    <div class="card my-5">
+      <div class="row g-0">
+        <div class="col-md-6">
+          <img src="12.JPG" class="img-fluid " alt=" octobar rose 1">
+        </div>
+        <div class="col-md-6">
+          <img src="13.JPG" class="img-fluid " id="taille" alt=" octobar rose 2">
+        </div>
+      </div>
+    </div>
+
+
+    <div class="card my-5">
+      <div class="row g-0">
+        <div class="col-md-6">
+          <img src="14.JPG" class="img-fluid " alt=" octobar rose 1">
+        </div>
+        <div class="col-md-6">
+          <img src="15.JPG" class="img-fluid " id="taille" alt=" octobar rose 2">
+        </div>
+      </div>
+    
+    </div>
+
+
+
+    <div class="card my-5">
+      <div class="row g-0">
+        <div class="col-md-6">
+          <img src="16.JPG" class="img-fluid " alt=" octobar rose 1">
+        </div>
+        <div class="col-md-6">
+          <img src="19.JPG" class="img-fluid " id="taille" alt=" octobar rose 2">
+        </div>
+      </div>
+    </div>
+
+
+    <div class="card my-5">
+      <div class="row g-0">
+        <div class="col-md-6">
+          <img src="18.JPG" class="img-fluid " alt=" octobar rose 1">
+        </div>
+        <div class="col-md-6">
+          <img src="17.JPG" class="img-fluid " id="taille" alt=" octobar rose 2">
+        </div>
+      </div>
+    </div>
+
+    
+        
+  </section>
+
+  <footer class="footer mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 ">
+          <h5>Contact Us</h5>
+          <div>
+            <a  class="a" href="https://www.facebook.com/fenixtn">Facebook</a>
+            <a class="a" href="https://www.instagram.com/fenix.tunisie?igsh=MWphZWtmY2NvYjBkeA==">Instagram</a>
+            <a class="a" href="mailto:fenixtunisie1219@gmail.com">Gmail</a>
+          </div>
+        </div>
+        <div class="col-md-6 ">
+          <h5>About Us</h5>
+          <p>
+            تصـــــميم و طبــــاعـــة<br>
+            cahier , pins , mug , cadeaux , porte clé (personnalisé)<br>S
+            Printing Service · Wholesale Store · Graphic Designer
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

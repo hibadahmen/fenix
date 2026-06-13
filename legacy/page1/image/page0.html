@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion | Fenix Tunisie</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="logoooooo.png" type="image/x-icon">
+
+    <style>
+        :root {
+            --fenix-red: #890509;
+            --fenix-red-dark: #680307;
+            --fenix-green: #016515;
+            --fenix-ink: #161616;
+            --fenix-paper: #ffffff;
+            --fenix-muted: #f5f1ed;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            color: var(--fenix-ink);
+            background:
+                linear-gradient(90deg, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.58)),
+                url("chebka.png") center / cover fixed no-repeat;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .navbar {
+            background: rgba(0, 0, 0, 0.92);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.16);
+        }
+
+        .navbar .nav-link {
+            color: #ffffff;
+            font-size: 18px;
+            letter-spacing: 0.2px;
+            transition: color 0.25s ease;
+        }
+
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active {
+            color: #ffcc00;
+        }
+
+        .navbar .navbar-brand {
+            color: #ffffff;
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .navbar-toggler {
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+
+        .navbar-toggler-icon {
+            filter: invert(1);
+        }
+
+        .logo-imgnav {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            margin-right: 12px;
+            object-fit: cover;
+        }
+
+        .login-hero {
+            min-height: calc(100vh - 68px);
+            display: grid;
+            align-items: center;
+            padding: 52px 0;
+        }
+
+        .brand-block {
+            max-width: 680px;
+        }
+
+        .brand-mark {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 28px;
+        }
+
+        .logo-img {
+            width: 82px;
+            height: 82px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.18);
+        }
+
+        .logo-text {
+            margin: 0;
+            color: var(--fenix-red);
+            font-size: clamp(2.4rem, 6vw, 4.6rem);
+            font-weight: 800;
+            line-height: 1;
+        }
+
+        .hero-title {
+            margin: 0 0 18px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: clamp(2.4rem, 6vw, 5.2rem);
+            font-weight: 800;
+            line-height: 1.02;
+        }
+
+        .hero-title .green {
+            color: var(--fenix-green);
+        }
+
+        .hero-title .red {
+            color: var(--fenix-red);
+        }
+
+        .hero-copy {
+            max-width: 610px;
+            margin: 0;
+            color: #2f2f2f;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .login-card {
+            max-width: 430px;
+            margin-left: auto;
+            padding: 34px;
+            color: var(--fenix-paper);
+            background: rgba(10, 10, 10, 0.86);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            border-radius: 8px;
+            box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+            backdrop-filter: blur(8px);
+        }
+
+        .login-card h2 {
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+
+        .login-card .subtitle {
+            margin-bottom: 26px;
+            color: rgba(255, 255, 255, 0.72);
+        }
+
+        .form-label {
+            font-weight: 700;
+        }
+
+        .form-control {
+            min-height: 48px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            border-radius: 8px;
+        }
+
+        .form-control:focus {
+            border-color: #ffcc00;
+            box-shadow: 0 0 0 0.2rem rgba(255, 204, 0, 0.18);
+        }
+
+        .btn-login {
+            min-height: 48px;
+            margin-top: 10px;
+            color: #ffffff;
+            background: var(--fenix-red);
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 700;
+            transition: background 0.25s ease, transform 0.25s ease;
+        }
+
+        .btn-login:hover {
+            color: #ffffff;
+            background: var(--fenix-green);
+            transform: translateY(-1px);
+        }
+
+        .social-label {
+            margin: 28px 0 14px;
+            color: rgba(255, 255, 255, 0.74);
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .social-icons a {
+            width: 44px;
+            height: 44px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            font-size: 24px;
+            transition: background 0.25s ease, color 0.25s ease;
+        }
+
+        .social-icons a:hover {
+            color: #ffcc00;
+            background: rgba(255, 255, 255, 0.18);
+        }
+
+        @media (max-width: 991px) {
+            .login-hero {
+                padding: 34px 0;
+            }
+
+            .login-card {
+                max-width: none;
+                margin: 34px 0 0;
+            }
+        }
+
+        @media (max-width: 575px) {
+            .brand-mark {
+                margin-bottom: 20px;
+            }
+
+            .logo-img {
+                width: 64px;
+                height: 64px;
+            }
+
+            .login-card {
+                padding: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid px-3 px-lg-4">
+            <img src="logo.jpg" alt="Logo Fenix" class="logo-imgnav">
+            <a class="navbar-brand" href="page1.html">Fenix Tunisie</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Afficher le menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="page1.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page3.html">Pins</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page2.html">Cadeaux</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="page4.html">Produits Palestine</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="page0.html">Connexion</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="login-hero">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <section class="col-lg-7 brand-block">
+                    <div class="brand-mark">
+                        <img src="logo.jpg" alt="Logo Fenix" class="logo-img">
+                        <h1 class="logo-text">Fenix</h1>
+                    </div>
+                    <h2 class="hero-title">We Stand <br><span class="green">With</span> <span class="red">Palestine</span></h2>
+                    <p class="hero-copy" dir="rtl" lang="ar">
+                        نحن بحاجة فلسطين اكثر مما هي بحاجتنا. غرسها جذور من الجنة.
+                        قال رب بما انعمت علي فلن اكون ظهيرا للمجرمين.
+                        اينما نكون تكون فلسطين.
+                    </p>
+                </section>
+
+                <section class="col-lg-5">
+                    <div class="login-card">
+                        <h2 class="text-center">Connexion</h2>
+                        <p class="subtitle text-center">Accedez a votre espace Fenix.</p>
+
+                        <form action="page1.html">
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Adresse email</label>
+                                <input type="email" id="email" name="email" class="form-control" placeholder="exemple@email.com" autocomplete="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="password" class="form-label">Mot de passe</label>
+                                <input type="password" id="password" name="password" class="form-control" placeholder="Votre mot de passe" autocomplete="current-password" required>
+                            </div>
+                            <button type="submit" class="btn btn-login w-100">Se connecter</button>
+                        </form>
+
+                        <p class="social-label text-center">Suivez-nous</p>
+                        <div class="social-icons" aria-label="Liens sociaux">
+                            <a href="https://www.facebook.com/fenixtn" target="_blank" rel="noreferrer" aria-label="Facebook">
+                                <ion-icon name="logo-facebook"></ion-icon>
+                            </a>
+                            <a href="https://www.instagram.com/fenix.tunisie" target="_blank" rel="noreferrer" aria-label="Instagram">
+                                <ion-icon name="logo-instagram"></ion-icon>
+                            </a>
+                            <a href="mailto:fenixtunisie1219@gmail.com" aria-label="Email">
+                                <ion-icon name="mail"></ion-icon>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+</body>
+</html>
